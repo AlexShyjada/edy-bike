@@ -620,3 +620,26 @@ button { font: inherit; }
   .plan { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .plan .btn { grid-column: 1 / -1; }
 }
+
+/* Diferenciais do passeio */
+.edge { margin-top: 48px; }
+.edge__list { margin-top: 16px; }
+.edge__list li { flex: none; width: 200px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px; padding: 18px 16px; border-radius: 20px; background: var(--white); }
+.bg-white .edge__list li { background: var(--sand); }
+.edge__icon { width: 40px; height: 40px; padding: 9px; margin-bottom: 6px; border-radius: 50%; background: var(--lime); fill: none; stroke: var(--ink); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.edge__list h3 { font-family: var(--display); font-weight: 800; font-variation-settings: "opsz" 96; font-size: 17px; line-height: 1.1; }
+.edge__list p { font-size: 14px; line-height: 1.45; color: var(--muted); }
+.bg-white .edge { margin: 0 0 64px; }
+@media (min-width: 700px) {
+  .edge__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; overflow: visible; margin-inline: 0; padding: 0; }
+  .edge__list li { width: auto; }
+}
+@media (min-width: 900px) {
+  .edge { margin-top: 72px; }
+  .edge__list { gap: 16px; }
+  .edge__list li { padding: 24px; border-radius: 24px; }
+  .edge__list h3 { font-size: 20px; }
+  .edge__list p { font-size: 15px; }
+  .bg-white .edge { margin-bottom: 96px; }
+}
+@media (min-width: 1280px) { .edge__list { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
