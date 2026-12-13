@@ -29,6 +29,15 @@ python3 -m http.server 8000
 # abra http://localhost:8000
 ```
 
+## Teste de responsividade
+
+```sh
+python3 -m http.server 8765 &
+node tests/responsividade.js   # precisa do Playwright; esperado: TOTAL 0
+```
+
+Roda as 4 páginas em 18 larguras (320 a 1920 px) e acusa rolagem horizontal, conteúdo fora da margem, texto vazando, botão quebrando linha, sobreposição e alvo de toque menor que 44 px.
+
 ## Publicar
 
 Qualquer hospedagem estática serve (GitHub Pages, Netlify, Vercel, Cloudflare Pages).
