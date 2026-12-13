@@ -120,6 +120,7 @@ button { font: inherit; }
 .btn--dende .btn__arrow { background: var(--white); color: var(--dende-text); }
 .btn--outline-dark { background: transparent; color: var(--white); box-shadow: inset 0 0 0 1.5px var(--line-dark); }
 .btn--outline-dark .btn__arrow { background: var(--dende); color: var(--white); }
+.btn--outline { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
 .btn--sand { background: var(--sand); color: var(--ink); }
 .btn--sol { background: var(--sol); color: var(--ink); }
 
@@ -231,6 +232,7 @@ button { font: inherit; }
 .stops li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 14px 0; border-top: 1px solid var(--line); }
 .stops strong { font-weight: 600; font-size: 18px; }
 .stops span { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.feature__ctas { display: flex; flex-wrap: wrap; gap: 12px; }
 .mosaic { display: flex; gap: 12px; }
 .mosaic .photo { width: 260px; height: 300px; }
 @media (min-width: 900px) {
