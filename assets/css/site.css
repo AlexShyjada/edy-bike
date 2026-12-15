@@ -182,7 +182,7 @@ button { font: inherit; }
 @media (min-width: 900px) {
   .hero--home { min-height: 0; background: linear-gradient(180deg, #26488c 0%, #3e6eb2 30%, #3e6eb2 100%); }
   .hero--home .hero__media { top: 229px; }
-  .hero--home .hero__media img { object-position: 50% 50%; }
+  .hero--home .hero__media img { object-position: 57% 50%; }
   .hero--home::before { top: 229px; height: 200px; background: linear-gradient(180deg, #3e6eb2 0%, rgba(62,110,178,0) 100%); }
   .hero--home::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(10,13,23,.35) 0%, rgba(10,13,23,.1) 50%, rgba(10,13,23,0) 70%); }
 }
@@ -191,7 +191,7 @@ button { font: inherit; }
   .hero--home { min-height: 0; display: flex; flex-direction: column; background: linear-gradient(180deg, #26488c 0%, #3e6eb2 100%); }
   .hero--home::before { display: none; }
   .hero--home .hero__media { position: relative; order: 2; inset: auto; aspect-ratio: 1584 / 672; margin-top: 40px; }
-  .hero--home .hero__media img { object-position: 50% 50%; }
+  .hero--home .hero__media img { object-position: 57% 50%; }
 }
 
 /* Landings: foto embaixo no mobile, tela cheia no desktop */
@@ -727,3 +727,95 @@ body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
   .ticker:hover .ticker__track, .ticker:active .ticker__track, .ticker:focus-within .ticker__track { animation-play-state: paused; }
 }
 @keyframes ticker { to { transform: translateX(calc(-50% - 6px)); } }
+
+/* Home · bike tour no mobile: sem preços nem fotos, roteiros sobem logo após o texto */
+@media (max-width: 899px) {
+  [aria-labelledby="explore-title"] > .wrap { display: flex; flex-direction: column; }
+  [aria-labelledby="explore-title"] .feature,
+  [aria-labelledby="explore-title"] .feature__text { display: contents; }
+  [aria-labelledby="explore-title"] .feature__text > * { order: 1; }
+  [aria-labelledby="explore-title"] .stops,
+  [aria-labelledby="explore-title"] .mosaic,
+  [aria-labelledby="explore-title"] .mt-d-72 .sec-head { display: none; }
+  [aria-labelledby="explore-title"] .mt-d-72 { order: 2; margin-top: 20px !important; }
+  [aria-labelledby="explore-title"] .feature__ctas { order: 3; margin-top: 24px; }
+  [aria-labelledby="explore-title"] .edge { order: 4; }
+}
+
+/* Diferenciais no mobile: grid 2 colunas, sem rótulo */
+@media (max-width: 899px) {
+  .edge > .label { display: none; }
+  .edge__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; overflow: visible; margin-inline: 0; padding: 0; scroll-snap-type: none; }
+  .edge__list li { width: auto; padding: 16px 14px; }
+  [aria-labelledby="explore-title"] .edge { margin-top: 32px; }
+}
+
+/* Ícones dos botões */
+.btn__arrow { display: inline-grid; place-items: center; line-height: 0; }
+.btn__arrow svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.btn--sm .btn__arrow svg { width: 16px; height: 16px; }
+@media (min-width: 900px) {
+  .diy .btn { align-self: flex-start; }
+  .diy .btn__arrow { display: inline-grid; }
+}
+@media (max-width: 899px) {
+  [aria-labelledby="explore-title"] > .wrap { gap: 16px; align-items: flex-start; }
+  [aria-labelledby="explore-title"] .mt-d-72,
+  [aria-labelledby="explore-title"] .edge { align-self: stretch; }
+  [aria-labelledby="explore-title"] .mt-d-72 { margin-top: 8px !important; }
+  [aria-labelledby="explore-title"] .feature__ctas { margin-top: 8px; }
+  [aria-labelledby="explore-title"] .edge { margin-top: 24px; }
+}
+
+/* Explorar: seta da linha de roteiro só no desktop */
+.route-row__go { display: none; }
+@media (min-width: 900px) { .route-row__go { display: inline-grid; } }
+
+/* Menu hambúrguer (substitui a tab bar) */
+body { padding-bottom: 0; }
+.menu { position: static; }
+.menu summary { list-style: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: rgba(255,255,255,.14); color: var(--white); cursor: pointer; backdrop-filter: blur(8px); }
+.menu summary::-webkit-details-marker { display: none; }
+.menu summary:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
+.menu summary svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.menu .menu__close, .menu[open] .menu__open { display: none; }
+.menu[open] .menu__close { display: inline; }
+.menu[open] summary { background: var(--white); color: var(--ink); }
+.menu__panel { position: absolute; z-index: 60; top: 72px; left: var(--gutter); right: var(--gutter); display: flex; flex-direction: column; padding: 8px; border-radius: 24px; background: var(--white); box-shadow: 0 20px 50px rgba(0,0,0,.28); }
+.menu__panel a { display: flex; align-items: center; gap: 14px; min-height: 56px; padding: 0 16px; border-radius: 16px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 17px; }
+.menu__panel a + a { border-top: 1px solid var(--line); }
+.menu__panel a:hover, .menu__panel a:focus-visible { background: var(--sand); outline: none; }
+.menu__panel a[aria-current="page"] { background: var(--lime-card); border-color: transparent; }
+.menu__panel svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.nav__right { gap: 10px; }
+@media (min-width: 900px) { .menu__panel { top: 96px; left: auto; width: 340px; } }
+@media (min-width: 1100px) { .menu { display: none; } .nav__right { gap: 24px; } }
+
+/* Home · escola no mobile: fotos depois dos instrutores */
+@media (max-width: 899px) {
+  [aria-labelledby="school-title"] > .wrap { display: flex; flex-direction: column; }
+  [aria-labelledby="school-title"] .school { display: contents; }
+  [aria-labelledby="school-title"] .school__text { order: 1; }
+  [aria-labelledby="school-title"] .mt-d-72 { order: 2; }
+  [aria-labelledby="school-title"] .school-mosaic { order: 3; margin-top: 32px; }
+}
+
+/* Aprenda · medos em grid no mobile */
+@media (max-width: 899px) {
+  .fears { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; overflow: visible; margin-inline: 0; padding: 0; scroll-snap-type: none; }
+  .fear { width: auto !important; padding: 16px 14px; }
+  .fear h3 { font-size: 16px; }
+  .fear p { font-size: 13px; line-height: 1.4; }
+}
+.menu:not([open]) .menu__panel { display: none; }
+@media (min-width: 900px) { .menu__panel { right: max(var(--gutter), calc((100% - 1200px) / 2)); } }
+@media (max-width: 359px) { .btn { font-size: 15px; } }
+
+/* Explorar · "Reservar leva 2 minutos": foto depois dos passos no mobile */
+@media (max-width: 899px) {
+  .how { display: flex; flex-direction: column; }
+  .how__intro { display: contents; }
+  .how__intro > h2, .how__intro > .lead { order: 1; }
+  .how-steps { order: 2; }
+  .how__intro > .photo { order: 3; margin-top: 24px; }
+}
