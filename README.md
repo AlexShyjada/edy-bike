@@ -10,7 +10,7 @@ Feito a partir do Figma aprovado (v2, páginas desktop e mobile).
 | `/` | Home |
 | `/explore-salvador/` | Bike Tour (roteiros, preços, como reservar, dúvidas) |
 | `/aprenda-a-pedalar/` | Escola (método, pacotes, instrutores, local) |
-| `/comunidade/` | Clube de pedal (agenda, níveis, como entrar) |
+| `/clube-de-pedal/` | Clube de pedal (agenda, níveis, como entrar) |
 
 ## Stack
 
@@ -48,10 +48,10 @@ No GitHub Pages: Settings → Pages → Deploy from a branch → `main` / root.
 Os trechos provisórios aparecem com fundo listrado no site (classe `.todo`).
 
 - **Fotos:** as atuais têm cerca de 1K de largura. Fazer upscale (2x) e trocar os arquivos em `assets/img/` mantendo os nomes.
-- **Instrutores:** nome, bio curta, foto e WhatsApp de cada um (Home e Aprenda a pedalar).
-- **Escola:** preços dos três pacotes (hoje "R$ —") e confirmar "Turmas pequenas, no seu ritmo".
+- **Instrutores:** nome, foto e WhatsApp (bios são fictícias) de cada um (Home e Aprenda a pedalar).
+- **Escola:** preços dos três pacotes são fictícios (R$ 90, 320 e 590) e confirmar "Turmas pequenas, no seu ritmo".
 - **Dúvidas do Bike Tour:** três respostas a confirmar (idade mínima e tamanhos de bike, chuva, idiomas).
 - **Depoimentos:** as citações escritas são exemplos. Trocar por falas reais.
-- **Agenda do clube:** a de dezembro é exemplo. Atualizar todo mês em `comunidade/index.html` e na Home.
+- **Agenda do clube:** a de dezembro é exemplo. Atualizar todo mês em `clube-de-pedal/index.html` e na Home.
 - **YouTube:** falta o link do canal (rodapé).
 - **Idiomas:** EN e ES aparecem no menu como "em breve".
