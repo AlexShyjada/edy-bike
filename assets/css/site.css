@@ -831,3 +831,10 @@ body { padding-bottom: 0; }
   .h-lg { font-size: clamp(28px, 8.2vw, 32px); line-height: 1; }
   .h-md { font-size: 26px; }
 }
+
+/* Clube · preço da assinatura */
+.plan .plan__price { display: flex; align-items: baseline; gap: 4px; margin-top: 16px; opacity: 1; font-family: var(--display); font-variation-settings: "opsz" 96; }
+.plan .plan__price b { font-weight: 800; font-size: 44px; line-height: 1; letter-spacing: -.03em; }
+.plan .plan__price span { font-weight: 700; font-size: 18px; }
+.plan .plan__alt { margin-top: 4px; font-size: 15px; opacity: .75; }
+@media (min-width: 900px) { .plan .plan__price b { font-size: 56px; } }
