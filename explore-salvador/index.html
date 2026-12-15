@@ -18,6 +18,7 @@
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<nav class="tabbar" aria-label="Navegação"><a href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg><span>Início</span></a><a href="../explore-salvador/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><span>Explorar</span></a><a href="../aprenda-a-pedalar/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="16" r="3.5"/><circle cx="18" cy="16" r="3.5"/><path d="M6 16l4-7h5l3 7M10 9l3 7M14 6h2"/></svg><span>Aprender</span></a><a href="../clube-de-pedal/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.5 0 4.5 2 4.5 4.5"/></svg><span>Clube</span></a></nav>
 <header class="nav">
   <div class="nav__inner">
     <a class="nav__logo" href="../" aria-label="Edy Bike, página inicial"><img src="../assets/logo/edy-bike-logo.svg" width="83" height="56" alt="Edy Bike Salvador"></a>
@@ -48,7 +49,7 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 id="rot-title" class="display h-lg">Escolha seu roteiro</h2>
-      <p class="lead" style="font-size:16px">São 9 roteiros fixos, de manhã ou no fim da tarde, mais trilhas e bate-voltas. Não achou o que queria? A gente monta um sob medida.</p>
+      <p class="lead m-hide" style="font-size:16px">São 9 roteiros fixos, de manhã ou no fim da tarde, mais trilhas e bate-voltas. Não achou o que queria? A gente monta um sob medida.</p>
     </div>
     <div class="route-list">
       <a class="route-row" href="https://wa.me/5571982181723?text=Oi%21%20Quero%20saber%20do%20roteiro%20Orla%20de%20Salvador." target="_blank" rel="noopener">
@@ -141,16 +142,16 @@
     <div class="edge">
     <p class="label">Vai junto em todo passeio</p>
     <ul class="edge__list rail">
-      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.5 0 4.5 2 4.5 4.5"/></svg><h3>Equipe treinada</h3><p>Guias locais especializados, do início ao fim.</p></li>
-      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16V11l2-5h14l2 5v5"/><path d="M3 11h18"/><circle cx="7.5" cy="16.5" r="2"/><circle cx="16.5" cy="16.5" r="2"/></svg><h3>Carro de apoio</h3><p>Cansou? Segue de carro, e a bike vai junto.</p></li>
-      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg><h3>Paradas para hidratação</h3><p>Pausas para água e fôlego ao longo do roteiro.</p></li>
-      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15a9 9 0 0 1 18 0v1H3z"/><path d="M12 6v5M7 8l2 3M17 8l-2 3"/><path d="M5 19h14"/></svg><h3>Bike e capacete</h3><p>Inclusos no preço. Você só aparece.</p></li>
-      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="3"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l1.5-3h5L16 7"/></svg><h3>Fotos do passeio</h3><p>O registro do dia vai junto, sem custo extra.</p></li>
-      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M10 3h4"/></svg><h3>No ritmo de quem pedala</h3><p>Ninguém fica para trás.</p></li>
+      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.5 0 4.5 2 4.5 4.5"/></svg><h3>Equipe treinada</h3><p class="m-hide">Guias locais especializados, do início ao fim.</p></li>
+      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16V11l2-5h14l2 5v5"/><path d="M3 11h18"/><circle cx="7.5" cy="16.5" r="2"/><circle cx="16.5" cy="16.5" r="2"/></svg><h3>Carro de apoio</h3><p class="m-hide">Cansou? Segue de carro, e a bike vai junto.</p></li>
+      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg><h3>Paradas para hidratação</h3><p class="m-hide">Pausas para água e fôlego ao longo do roteiro.</p></li>
+      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15a9 9 0 0 1 18 0v1H3z"/><path d="M12 6v5M7 8l2 3M17 8l-2 3"/><path d="M5 19h14"/></svg><h3>Bike e capacete</h3><p class="m-hide">Inclusos no preço. Você só aparece.</p></li>
+      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="3"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l1.5-3h5L16 7"/></svg><h3>Fotos do passeio</h3><p class="m-hide">O registro do dia vai junto, sem custo extra.</p></li>
+      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M10 3h4"/></svg><h3>No ritmo de quem pedala</h3><p class="m-hide">Ninguém fica para trás.</p></li>
     </ul>
   </div>
     <h2 id="preco-title" class="display h-lg">Quanto mais gente,<br>menor o preço.</h2>
-    <p class="lead mt-16" style="max-width:600px">Valor por pessoa, com tudo incluso. Sem taxa escondida, sem surpresa no fim do passeio.</p>
+    <p class="lead mt-16 m-hide" style="max-width:600px">Valor por pessoa, com tudo incluso. Sem taxa escondida, sem surpresa no fim do passeio.</p>
     <div class="prices">
       <div class="price"><p class="label">1 pessoa</p><p class="price__value"><small>R$</small><b>329</b></p><p>Experiência privativa · por pessoa</p></div>
       <div class="price"><p class="label">2 pessoas</p><p class="price__value"><small>R$</small><b>249</b></p><p>Ideal para casais · por pessoa</p></div>
@@ -164,13 +165,13 @@
   <div class="wrap how">
     <div class="how__intro">
       <h2 id="como-title" class="display h-lg">Reservar leva<br>2 minutos.</h2>
-      <p class="lead" style="max-width:420px">Sem cadastro, sem cartão. Você fala com uma pessoa de verdade pelo WhatsApp.</p>
+      <p class="lead m-hide" style="max-width:420px">Sem cadastro, sem cartão. Você fala com uma pessoa de verdade pelo WhatsApp.</p>
       <div class="photo "><img src="../assets/img/guia-lg.webp" srcset="../assets/img/guia-sm.webp 415w, ../assets/img/guia-lg.webp 747w" sizes="(min-width: 900px) 420px, 100vw" width="747" height="1000" alt="Guia da Edy Bike explicando o roteiro ao grupo" loading="lazy" decoding="async" style="object-position:50% 35%"></div>
     </div>
     <ol class="how-steps">
-      <li><b>01</b><div><h3>Escolha roteiro, data e grupo</h3><p>Manda no WhatsApp o roteiro que te interessou, o dia e quantas pessoas vão.</p></div></li>
-      <li><b>02</b><div><h3>Confirme com um sinal</h3><p>A gente confirma o horário, o ponto de encontro e reserva bikes no tamanho de cada um.</p></div></li>
-      <li><b>03</b><div><h3>Pedale com seu guia</h3><p>Bike revisada, capacete, água e fotos. Você só precisa de roupa leve e protetor solar.</p></div></li>
+      <li><b>01</b><div><h3>Escolha roteiro, data e grupo</h3><p class="m-hide">Manda no WhatsApp o roteiro que te interessou, o dia e quantas pessoas vão.</p></div></li>
+      <li><b>02</b><div><h3>Confirme com um sinal</h3><p class="m-hide">A gente confirma o horário, o ponto de encontro e reserva bikes no tamanho de cada um.</p></div></li>
+      <li><b>03</b><div><h3>Pedale com seu guia</h3><p class="m-hide">Bike revisada, capacete, água e fotos. Você só precisa de roupa leve e protetor solar.</p></div></li>
     </ol>
   </div>
 </section>

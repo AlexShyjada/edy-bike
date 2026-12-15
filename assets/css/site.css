@@ -699,3 +699,31 @@ button { font: inherit; }
 .route-row__price { justify-self: end; }
 @media (min-width: 900px) { .route-row__body { grid-template-columns: minmax(0, 1fr) auto; } }
 @media (min-width: 900px) { .route-row__tag { align-self: start; margin-top: 4px; } .route-row__body { grid-template-rows: auto 1fr; } .route-row__km, .route-row__price { align-self: end; } .route-row { height: 100%; } .route-row__body { flex: 1; } }
+/* Mobile: transição suave entre o bloco do texto e a foto */
+@media (max-width: 899px) {
+  .hero--landing .hero__media { margin-top: 0; }
+  .hero--landing .hero__media::after { background: linear-gradient(180deg, var(--ink-2) 0%, rgba(17,17,16,.82) 12%, rgba(17,17,16,.45) 30%, rgba(17,17,16,.12) 48%, rgba(17,17,16,0) 60%); }
+}
+.m-hide { }
+/* .m-hide: texto enxuto no mobile, aguardando escolha da proposta */
+
+/* Tab bar no celular e tablet (padrão de app: HIG tab bar / Material navigation bar) */
+.tabbar { position: fixed; inset: auto 0 0 0; z-index: 50; display: grid; grid-template-columns: repeat(4, 1fr); padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); background: rgba(14,14,12,.92); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border-top: 1px solid rgba(255,255,255,.08); }
+.tabbar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 52px; border-radius: 14px; color: rgba(255,255,255,.72); text-decoration: none; font-size: 11px; font-weight: 600; letter-spacing: .01em; }
+.tabbar svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.tabbar a[aria-current="page"] { color: var(--lime); }
+.tabbar a[aria-current="page"] svg { stroke-width: 2.2; }
+.tabbar a:focus-visible { outline: 2px solid var(--lime); outline-offset: -2px; }
+body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+@media (min-width: 1100px) { .tabbar { display: none; } body { padding-bottom: 0; } }
+
+/* Ticker de fotos (Home, roteiro em destaque) */
+.ticker__track { display: contents; }
+.ticker__dup { display: none; }
+@media (max-width: 899px) and (prefers-reduced-motion: no-preference) {
+  .ticker { overflow: hidden; scroll-snap-type: none; }
+  .ticker__track { display: flex; gap: 12px; width: max-content; animation: ticker 32s linear infinite; }
+  .ticker__dup { display: contents; }
+  .ticker:hover .ticker__track, .ticker:active .ticker__track, .ticker:focus-within .ticker__track { animation-play-state: paused; }
+}
+@keyframes ticker { to { transform: translateX(calc(-50% - 6px)); } }
