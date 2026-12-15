@@ -838,3 +838,14 @@ body { padding-bottom: 0; }
 .plan .plan__price span { font-weight: 700; font-size: 18px; }
 .plan .plan__alt { margin-top: 4px; font-size: 15px; opacity: .75; }
 @media (min-width: 900px) { .plan .plan__price b { font-size: 56px; } }
+
+/* Clube · título da assinatura maior que o preço */
+.plan h3 { font-size: 44px; line-height: .95; }
+.plan .plan__price b { font-size: 34px; }
+@media (min-width: 900px) { .plan h3 { font-size: 64px; } .plan .plan__price b { font-size: 44px; } }
+
+/* Botões com e sem seta na mesma altura */
+.btn { min-height: 56px; }
+.btn--plain { padding-block: 8px; }
+.btn--sm { min-height: 44px; }
+.nav__wa { min-height: 46px; padding-block: 8px; }
