@@ -735,7 +735,6 @@ body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
   [aria-labelledby="explore-title"] .feature__text { display: contents; }
   [aria-labelledby="explore-title"] .feature__text > * { order: 1; }
   [aria-labelledby="explore-title"] .stops,
-  [aria-labelledby="explore-title"] .mosaic,
   [aria-labelledby="explore-title"] .mt-d-72 .sec-head { display: none; }
   [aria-labelledby="explore-title"] .mt-d-72 { order: 2; margin-top: 20px !important; }
   [aria-labelledby="explore-title"] .feature__ctas { order: 3; margin-top: 24px; }
@@ -818,4 +817,10 @@ body { padding-bottom: 0; }
   .how__intro > h2, .how__intro > .lead { order: 1; }
   .how-steps { order: 2; }
   .how__intro > .photo { order: 3; margin-top: 24px; }
+}
+
+/* Tickers de fotos no mobile */
+@media (max-width: 899px) {
+  [aria-labelledby="explore-title"] .mosaic { order: 3; align-self: stretch; margin-top: 16px; }
+  [aria-labelledby="explore-title"] .edge { order: 5; }
 }
