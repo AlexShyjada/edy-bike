@@ -824,3 +824,10 @@ body { padding-bottom: 0; }
   [aria-labelledby="explore-title"] .mosaic { order: 3; align-self: stretch; margin-top: 16px; }
   [aria-labelledby="explore-title"] .edge { order: 5; }
 }
+
+/* Tipografia mobile: H1 maior que H2 (aprovado pelo Alex) */
+@media (max-width: 899px) {
+  .hero h1 { font-size: clamp(38px, 11.6vw, 46px); line-height: .94; letter-spacing: -0.03em; }
+  .h-lg { font-size: clamp(28px, 8.2vw, 32px); line-height: 1; }
+  .h-md { font-size: 26px; }
+}
