@@ -21,7 +21,7 @@
 <header class="nav">
   <div class="nav__inner">
     <a class="nav__logo" href="./" aria-label="Edy Bike, página inicial"><img src="assets/logo/edy-bike-logo.svg" width="83" height="56" alt="Edy Bike Salvador"></a>
-    <nav class="nav__links" aria-label="Principal"><a href="explore-salvador/">Explorar Salvador</a><a href="aprenda-a-pedalar/">Aprender a pedalar</a><a href="comunidade/">Comunidade</a><a href="explore-salvador/#duvidas">Dúvidas</a></nav>
+    <nav class="nav__links" aria-label="Principal"><a href="./" aria-current="page">Início</a><a href="explore-salvador/">Explorar Salvador</a><a href="aprenda-a-pedalar/">Aprender a pedalar</a><a href="comunidade/">Comunidade</a><a href="explore-salvador/#duvidas">Dúvidas</a></nav>
     <div class="nav__right">
       <span class="nav__lang" title="Versões em inglês e espanhol em breve">PT · EN · ES</span>
       <a class="btn btn--lime nav__wa" href="https://wa.me/5571982181723?text=Oi%2C%20Edy%20Bike%21%20Vim%20pelo%20site." target="_blank" rel="noopener">WhatsApp</a>
@@ -30,7 +30,7 @@
 </header>
 <main id="conteudo">
 <section class="hero hero--home" aria-labelledby="hero-title">
-  <div class="hero__media"><picture><source media="(min-width: 900px)" srcset="assets/img/home-hero-sm.webp 792w, assets/img/home-hero-lg.webp 1584w" sizes="100vw">
+  <div class="hero__media"><picture><source media="(min-width: 600px)" srcset="assets/img/home-hero-sm.webp 792w, assets/img/home-hero-lg.webp 1584w" sizes="100vw">
            <img src="assets/img/home-hero-m-lg.webp" srcset="assets/img/home-hero-m-sm.webp 384w, assets/img/home-hero-m-lg.webp 768w" sizes="100vw" width="768" height="1376" alt="Turma da Edy Bike reunida com as bikes na orla de Salvador" fetchpriority="high"></picture></div>
   <div class="hero__content">
     <p class="hero__seal"><span class="m-only">Tour, escola e clube de pedal · Salvador</span><span class="d-only">Bike Tour, escola e clube de pedal · Salvador, BA</span></p>
@@ -47,9 +47,9 @@
 <section class="stats" aria-label="A Edy Bike em números">
   <div class="wrap stats__grid">
     <div><p class="stats__num">14,5 mil</p><p class="stats__txt">pessoas acompanham a turma no Instagram</p></div>
+    <div><p class="stats__num">+3 mil</p><p class="stats__txt">alunos já aprenderam a pedalar com a gente</p></div>
     <div><p class="stats__num">8</p><p class="stats__txt">roteiros para conhecer a cidade</p></div>
-    <div><p class="stats__num">4</p><p class="stats__txt">pedais da turma todo mês</p></div>
-    <div><p class="stats__num">100%</p><p class="stats__txt">guias locais, nascidos e criados em Salvador</p></div>
+        <div><p class="stats__num">100%</p><p class="stats__txt">guias locais, nascidos e criados em Salvador</p></div>
   </div>
 </section>
 
@@ -57,15 +57,19 @@
   <div class="wrap">
     <div class="feature">
       <div class="feature__text">
-        <span class="chip chip--mar">Roteiro em destaque</span>
-        <h2 id="explore-title" class="display h-lg">Do Farol ao Bonfim,<br>no ritmo da bike.</h2>
-        <p class="lead" style="max-width:470px">Nosso roteiro mais pedido: 16 km com guia local, do cartão-postal da Barra até a fita do Bonfim. Bicicleta, capacete e fotos inclusos.</p>
-        <ol class="stops">
-          <li><strong>Farol da Barra</strong><span>km 0 · saída</span></li>
-          <li><strong>Pelourinho e Comércio</strong><span>km 8 · parada</span></li>
-          <li><strong>Colina do Bonfim</strong><span>km 16 · chegada</span></li>
-        </ol>
-        <a class="btn btn--mar " href="explore-salvador/">Ver roteiros e preços<span class="btn__arrow" aria-hidden="true">→</span></a>
+        <span class="chip chip--mar">Bike tour particular</span>
+        <h2 id="explore-title" class="display h-lg">Bora fazer<br>um bike tour?</h2>
+        <p class="lead" style="max-width:470px">Para turistas e moradores que querem conhecer Salvador pedalando. O passeio é particular, só para você e quem você levar, e não precisa ter experiência.</p>
+        <ul class="stops" aria-label="Preço por pessoa">
+          <li><strong>Sozinho</strong><span>R$ 329</span></li>
+          <li><strong>Em casal</strong><span>R$ 249/pessoa</span></li>
+          <li><strong>Família · 3 a 5</strong><span>R$ 219/pessoa</span></li>
+          <li><strong>Amigos · 6 a 10</strong><span>R$ 189/pessoa</span></li>
+        </ul>
+        <div class="feature__ctas">
+          <a class="btn btn--mar " href="https://wa.me/5571982181723?text=Oi%21%20Quero%20fazer%20um%20bike%20tour%20particular%20por%20Salvador." target="_blank" rel="noopener">Montar meu tour<span class="btn__arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--outline btn--plain " href="explore-salvador/">Ver roteiros</a>
+        </div>
       </div>
       <div class="mosaic rail">
         <div class="photo "><img src="assets/img/farol-lg.webp" srcset="assets/img/farol-sm.webp 497w, assets/img/farol-lg.webp 896w" sizes="(min-width: 900px) 380px, 260px" width="896" height="1200" alt="Ciclistas da Edy Bike em frente ao Farol da Barra" loading="lazy" decoding="async"></div>
@@ -73,6 +77,18 @@
         <div class="photo "><img src="assets/img/bonfim-lg.webp" srcset="assets/img/bonfim-sm.webp 373w, assets/img/bonfim-lg.webp 672w" sizes="(min-width: 900px) 264px, 260px" width="672" height="900" alt="Grupo na Colina do Bonfim" loading="lazy" decoding="async"></div>
       </div>
     </div>
+
+    <div class="edge">
+    <p class="label">Vai junto em todo passeio</p>
+    <ul class="edge__list rail">
+      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.5 0 4.5 2 4.5 4.5"/></svg><h3>Equipe treinada</h3><p>Guias locais especializados, do início ao fim.</p></li>
+      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16V11l2-5h14l2 5v5"/><path d="M3 11h18"/><circle cx="7.5" cy="16.5" r="2"/><circle cx="16.5" cy="16.5" r="2"/></svg><h3>Carro de apoio</h3><p>Cansou? Segue de carro, e a bike vai junto.</p></li>
+      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg><h3>Paradas para hidratação</h3><p>Pausas para água e fôlego ao longo do roteiro.</p></li>
+      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15a9 9 0 0 1 18 0v1H3z"/><path d="M12 6v5M7 8l2 3M17 8l-2 3"/><path d="M5 19h14"/></svg><h3>Bike e capacete</h3><p>Inclusos no preço. Você só aparece.</p></li>
+      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="3"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l1.5-3h5L16 7"/></svg><h3>Fotos do passeio</h3><p>O registro do dia vai junto, sem custo extra.</p></li>
+      <li><svg class="edge__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M10 3h4"/></svg><h3>No ritmo de quem pedala</h3><p>Ninguém fica para trás.</p></li>
+    </ul>
+  </div>
 
     <div class="mt-d-72" style="margin-top:48px">
       <div class="sec-head">
@@ -132,7 +148,7 @@
         <div class="diy">
           <h3>Monte o seu roteiro.</h3>
           <p>Diga onde quer ir, quanto quer pedalar e quantas pessoas são. A gente desenha o passeio.</p>
-          <a class="btn btn--mar " href="https://wa.me/5571982181723?text=Oi%21%20Quero%20montar%20um%20roteiro%20sob%20medida." target="_blank" rel="noopener">Pedir no WhatsApp<span class="btn__arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--mar " href="https://wa.me/5571982181723?text=Oi%21%20Quero%20montar%20um%20roteiro%20sob%20medida." target="_blank" rel="noopener">Pedir roteiro<span class="btn__arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
     </div>
@@ -150,7 +166,7 @@
       <div class="school__text">
         <span class="chip chip--sol">Escola de pedal · Salvador</span>
         <h2 id="school-title" class="display h-lg">Aprenda<br>a pedalar.</h2>
-        <p class="lead" style="max-width:500px">A escola da Edy Bike ensina adultos que nunca pedalaram, com instrutor ao seu lado em toda aula, num lugar plano e seguro, do equilíbrio ao primeiro passeio.</p>
+        <p class="lead" style="max-width:500px">Mais de 3 mil alunos já aprenderam a pedalar com a Edy Bike. Ensinamos adultos que nunca pedalaram, com instrutor ao seu lado em toda aula, num lugar plano e seguro, do equilíbrio ao primeiro passeio.</p>
         <div class="facts">
           <div><p class="label">Instrutores</p><p>Instrutor ao lado em toda aula</p></div>
           <div><p class="label">Turmas</p><p>Turmas pequenas, no seu ritmo</p></div>
