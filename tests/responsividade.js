@@ -1,7 +1,7 @@
 // Teste de responsividade: sirva a raiz em :8765 (python3 -m http.server 8765) e rode `node tests/responsividade.js`. Esperado: TOTAL 0.
 const { chromium } = require('playwright');
 const W = (process.argv[2]||'320,360,375,390,414,430,480,600,768,820,900,1024,1100,1280,1366,1440,1680,1920').split(',').map(Number);
-const pages = (process.argv[3]||'index,explore-salvador,aprenda-a-pedalar,clube-de-pedal').split(',');
+const pages = (process.argv[3]||'index,bike-tour,aprenda-a-pedalar,clube-de-pedal').split(',');
 (async () => {
   const b = await chromium.launch();
   let total = 0;

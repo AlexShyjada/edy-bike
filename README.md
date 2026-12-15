@@ -8,7 +8,7 @@ Feito a partir do Figma aprovado (v2, páginas desktop e mobile).
 | URL | Página |
 | --- | --- |
 | `/` | Home |
-| `/explore-salvador/` | Bike Tour (roteiros, preços, como reservar, dúvidas) |
+| `/bike-tour/` | Bike Tour (roteiros, preços, como reservar, dúvidas) |
 | `/aprenda-a-pedalar/` | Escola (método, pacotes, instrutores, local) |
 | `/clube-de-pedal/` | Clube de pedal (agenda, níveis, como entrar) |
 

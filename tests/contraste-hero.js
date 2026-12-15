@@ -3,7 +3,7 @@ const fs=require('fs');
 (async () => {
   const b = await chromium.launch();
   const out=[];
-  for (const w of [390,768,1024,1440,1920]) for (const p of ['','explore-salvador/','aprenda-a-pedalar/','clube-de-pedal/']) {
+  for (const w of [390,768,1024,1440,1920]) for (const p of ['','bike-tour/','aprenda-a-pedalar/','clube-de-pedal/']) {
     const m=w<900;
     const pg = await b.newPage({viewport:{width:w,height:m?844:1000}, isMobile:m});
     await pg.goto('http://localhost:8765/'+p,{waitUntil:'networkidle'});
