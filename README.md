@@ -14,10 +14,11 @@ Feito a partir do Figma aprovado (v2, páginas desktop e mobile).
 
 ## Stack
 
-HTML estático + um CSS (`assets/css/site.css`). Sem build, sem JavaScript.
+HTML estático, com CSS e JavaScript próprios. Sem build.
 
-- Fontes próprias em woff2: Bricolage Grotesque 800, Inter (variável) e JetBrains Mono 500.
-- Fotos em WebP com duas larguras (`-sm` e `-lg`), `srcset`, `loading="lazy"` e prioridade alta só no hero.
+- Fontes próprias em woff2: Bricolage Grotesque 800 e Inter (variável).
+- Fotos em WebP em até quatro larguras (`assets/img/r/`), com uma prévia borrada embutida na página.
+- A reserva do bike tour (`assets/reserva.js`) monta o pedido e abre o WhatsApp; nada fica guardado no site.
 - Mobile primeiro. Carrosséis com scroll-snap no celular viram grade a partir de 900 px.
 - Todas as conversões vão para o WhatsApp (71) 98218-1723 com mensagem pronta.
 - Caminhos relativos: funciona na raiz de um domínio ou num subcaminho (GitHub Pages).
