@@ -1,0 +1,21 @@
+/* Troca de página: corte inclinado do site, com uma faixa na cor da página de destino. A página antiga fica até a nova estar pronta. */
+@view-transition{navigation:auto}
+::view-transition-group(root){animation:none}
+::view-transition-image-pair(root){isolation:isolate;background:var(--troca,#c6e21c)}
+::view-transition-old(root),::view-transition-new(root){mix-blend-mode:normal;animation:.62s cubic-bezier(.7,0,.2,1) both}
+::view-transition-old(root){animation-name:troca-sai}
+::view-transition-new(root){animation-name:troca-entra;animation-delay:.1s}
+@keyframes troca-sai{from{clip-path:polygon(-30% 0,114% 0,100% 100%,-30% 100%);translate:0}to{clip-path:polygon(-30% 0,0% 0,-14% 100%,-30% 100%);translate:-4%}}
+@keyframes troca-entra{from{clip-path:polygon(114% 0,130% 0,130% 100%,100% 100%)}to{clip-path:polygon(0% 0,130% 0,130% 100%,-14% 100%)}}
+/* ao voltar no menu, o corte vem do outro lado */
+html:active-view-transition-type(volta)::view-transition-old(root){animation-name:troca-sai-v}
+html:active-view-transition-type(volta)::view-transition-new(root){animation-name:troca-entra-v}
+@keyframes troca-sai-v{from{clip-path:polygon(0% 0,130% 0,130% 100%,-14% 100%);translate:0}to{clip-path:polygon(114% 0,130% 0,130% 100%,100% 100%);translate:4%}}
+@keyframes troca-entra-v{from{clip-path:polygon(-30% 0,0% 0,-14% 100%,-30% 100%)}to{clip-path:polygon(-30% 0,114% 0,100% 100%,-30% 100%)}}
+@media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}::view-transition-old(root){display:none}}
+/* prévia borrada no lugar da foto; a foto entra por cima só depois de pronta */
+html .lq.lq.lq{background-image:var(--m);background-size:cover;background-position:var(--mp,50% 50%);background-repeat:no-repeat}
+html .fx1.lq.lq.lq{background:var(--m) 0 0/100% calc(100% - 88px) no-repeat,var(--c)}@media(max-width:599px){html .fx1.lq.lq.lq{background-size:100% 100%,auto}}
+.hf__f.lq{--mp:var(--p,50%) 100%}
+.js .lq img:not(.foto-ok){opacity:0}
+@keyframes aparece{from{opacity:0}}.js .lq img.foto-ok{animation:aparece .35s ease-out}.js .lq img.foto-ja{animation:none}
